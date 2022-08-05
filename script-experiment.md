@@ -1,0 +1,1 @@
+ls command use for listing all contains of the directory.
