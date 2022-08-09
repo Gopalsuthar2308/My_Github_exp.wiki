@@ -7,3 +7,14 @@ ls command use for listing all contains of the directory.
 
 link to github lab:
 https://github.com/Gopalsuthar2308/My_Github_exp/blob/script_exp/ls.sh
+
+
+cheatsheet for ls commands:
+
+| **ls commands with different options**         | **description**                                         | 
+|:------------------------------------------ | :---------------------------------------------------|
+| ls                                         | it it used to display contents of working directory |
+| ls -r                                      | it is used to display directories in reverse 
+                                               alphabetical order.                                 |
+| ls -a                                      | it is used to display hidden files inside working 
+                                               directory.                                          |
