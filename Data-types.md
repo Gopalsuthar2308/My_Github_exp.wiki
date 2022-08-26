@@ -4,7 +4,7 @@ integer is 4-state data type, integer can be either 0,1,x and z which represent 
 
 ****syntax :**** `integer variable_name;`
 
-![integer](https://user-images.githubusercontent.com/110448382/186763462-c82e1390-d5ce-4333-bedf-2d91a400a204.png)
+![integer](https://user-images.githubusercontent.com/110448382/186824975-f4a0493d-fe8d-4da9-8c6d-f9eaf43de032.png)
 
 
 ## 3. time
@@ -13,7 +13,7 @@ time is special data type for simulation time measuring. time is 4-state data ty
 
 ****Syntax :**** `time variable_name;`
 
-![time](https://user-images.githubusercontent.com/110448382/186763539-e13dea1b-f4d3-4772-8a6b-ebeff85dbf35.png)
+![time](https://user-images.githubusercontent.com/110448382/186825013-5d37ca86-66d8-4012-a437-d9b3c7f4d611.png)
 
 
 ## 4. real
@@ -22,7 +22,7 @@ The real data type implemented as a 64-bit real number. Real numbers can be spec
 
 ****syntax :**** `real variable_name;`
 
-![real](https://user-images.githubusercontent.com/110448382/186763576-8c2bdc42-5664-480c-935a-8d8b4441b3b9.png)
+![real](https://user-images.githubusercontent.com/110448382/186825049-8e139a76-5e2d-43f1-af75-f8e886d79ef3.png)
 
 
 ## 5. bit
@@ -31,7 +31,7 @@ bit is 2-state unsigned data type which is used most often testbenches. bit can 
 
 ****syntax :**** `bit variable_name;`
 
-![bit](https://user-images.githubusercontent.com/110448382/186763608-71d7d4a0-1687-47d0-a75e-27fca2773ea6.png)
+![bit](https://user-images.githubusercontent.com/110448382/186825098-59e5284a-6a0f-4fdc-8ad6-ff434a685832.png)
 
 
 ## 6. byte
@@ -40,7 +40,7 @@ byte is 2-state data type which is used most often testbenches. byte can be eith
 
 ****syntax :**** `byte variable_name;`
 
-![byte](https://user-images.githubusercontent.com/110448382/186763635-4447d461-ac4f-4dd4-abbd-6fd4b488ba41.png)
+![byte](https://user-images.githubusercontent.com/110448382/186825136-81275ffc-0942-43fe-b7bf-5aa42ba24ca9.png)
 
 
 ## 7. shortint 
@@ -49,7 +49,7 @@ shortint is 2-state data type, shortint can be either 0 or 1 which represent a 1
 
 ****syntax :**** `shortint variable_name;`
 
-![shortint](https://user-images.githubusercontent.com/110448382/186763696-85e221af-148a-414c-8843-338d500fb8d2.png)
+![shortint](https://user-images.githubusercontent.com/110448382/186825172-17bb35a1-c1a4-4071-ad9f-6e45e9011b8f.png)
 
 
 ## 8. int 
@@ -58,7 +58,7 @@ int is 2-state data type which is used most often testbenches. int can be either
 
 ****syntax :**** `int variable_name;`
 
-![int](https://user-images.githubusercontent.com/110448382/186763726-aa839a1e-cd3d-4c07-9d12-1e547dba546b.png)
+![int](https://user-images.githubusercontent.com/110448382/186825210-010b32ee-95c4-4c6e-b638-9f81ec703812.png)
 
 
 ## 9. longint 
@@ -67,5 +67,6 @@ longint is 2-state data type, longint can be either 0 or 1 which represent a 64-
 
 ****syntax :**** `longint variable_name;`
 
-![longint](https://user-images.githubusercontent.com/110448382/186763769-11a6987c-e21d-40b4-810a-695ea4e3dd3c.png)
+![longint](https://user-images.githubusercontent.com/110448382/186825249-c7470eb9-2738-4218-8d16-ce9634cd5c31.png)
+
 
