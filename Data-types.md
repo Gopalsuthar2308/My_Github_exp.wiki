@@ -81,3 +81,32 @@ longint is 2-state data type, longint can be either 0 or 1 which represent a 64-
 ![longint](https://user-images.githubusercontent.com/110448382/186825249-c7470eb9-2738-4218-8d16-ce9634cd5c31.png)
 
 
+
+
+
+
+
+# enum
+
+Enumerated data types defines a set of named values.
+
+****Syntax**** : `enum enum_base_type(optional) { <enum_name_declaration> = constant_expr(optional)...} <enum_type_identifier>;`
+
+* An enumerated type is stored as type ‘int’ unless specified as something else.
+* This type automatically gives a unique value to every name in the list.
+* Values default to the ‘int’ type starting at 0 and then incrementing by 1.
+* If a value is not specified for a name, it gets the value of the previous name in the list incremented by 1.
+
+---
+
+sl.no|Method | Description
+-- |-- | --
+1|first() | returns the value of the first member of the enumeration
+2|last() | returns the value of the last member of the enumeration
+3|next() | returns the value of next member of the enumeration
+4|prev() | returns the value of previous member of the enumeration
+5|num() | returns the number of elements in the given enumeration
+6|name() | returns the string representation of the given enumeration value
+
+
+---
