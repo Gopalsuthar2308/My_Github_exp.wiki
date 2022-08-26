@@ -1,6 +1,6 @@
 ## 2. integer
 
-integer is 4-state data type, integer can be either 0,1,x and z which represent a 32-bit signed number. initial value of integer is x. integer can hold values ranging from -2^31 to (2^31)-1.
+integer is 4-state data type, integer can be either 0,1,x and z which represent a 32-bit signed number. default value of integer is x. integer can hold values ranging from -2^31 to (2^31)-1.
 
 ****Syntax :**** `integer variable_name;`  
 ****Example :**** `integer data;`
