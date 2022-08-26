@@ -55,7 +55,7 @@ byte is 2-state data type which is used most often testbenches. byte can be eith
 
 shortint is 2-state data type, shortint can be either 0 or 1 which represent a 16-bit signed integer. initial value of shortint is 0.
 
-****Syntax :**** `shortint variable_name;`
+****Syntax :**** `shortint variable_name;`  
 ****Example :**** `shortint data;`
 
 ![shortint](https://user-images.githubusercontent.com/110448382/186825172-17bb35a1-c1a4-4071-ad9f-6e45e9011b8f.png)
@@ -65,7 +65,7 @@ shortint is 2-state data type, shortint can be either 0 or 1 which represent a 1
 
 int is 2-state data type which is used most often testbenches. int can be either 0 or 1 which represent a 32-bit signed integer. initial value of int is 0.
 
-****Syntax :**** `int variable_name;`
+****Syntax :**** `int variable_name;`  
 ****Example :**** `int data;`
 
 ![int](https://user-images.githubusercontent.com/110448382/186825210-010b32ee-95c4-4c6e-b638-9f81ec703812.png)
@@ -75,7 +75,7 @@ int is 2-state data type which is used most often testbenches. int can be either
 
 longint is 2-state data type, longint can be either 0 or 1 which represent a 64-bit signed integer. initial value of longint is 0.
 
-****Syntax :**** `longint variable_name;`
+****Syntax :**** `longint variable_name;`  
 ****Example :**** `longint data;`
 
 ![longint](https://user-images.githubusercontent.com/110448382/186825249-c7470eb9-2738-4218-8d16-ce9634cd5c31.png)
