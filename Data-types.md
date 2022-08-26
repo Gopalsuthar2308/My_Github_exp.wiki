@@ -13,8 +13,8 @@ integer is 4-state data type, integer can be either 0,1,x and z which represent 
 time is special data type for simulation time measuring. time is 4-state data type, time represent 64-bit unsigned integer, that can be used in conjunction with the $time system task to hold current simulation time.
 
 ****Syntax :**** `time variable_name;`  
-****Example :**** `time t;`     // declaration  
-`t=$time;`    // get current simulation time
+****Example :**** `time t;`       
+`t=$time;`    
 
 ![time](https://user-images.githubusercontent.com/110448382/186825013-5d37ca86-66d8-4012-a437-d9b3c7f4d611.png)
 
@@ -24,8 +24,8 @@ time is special data type for simulation time measuring. time is 4-state data ty
 The real data type implemented as a 64-bit real number. Real numbers can be specified in either decimal notation (4.43) or in scientific notation (42e8). initial value of real data type is 0.
 
 ****Syntax :**** `real variable_name;`  
-****Example :**** `real data;`    // declaration  
-`data = 4.43;`   // assigning real value
+****Example :**** `real data;`      
+`data = 4.43;`   
 
 ![real](https://user-images.githubusercontent.com/110448382/186825049-8e139a76-5e2d-43f1-af75-f8e886d79ef3.png)
 
@@ -35,8 +35,8 @@ The real data type implemented as a 64-bit real number. Real numbers can be spec
 bit is 2-state 32-bit unsigned integer which is used most often testbenches. bit can be either 0 or 1 which represents a single bit. initial value of bit data type is 0.
 
 ****Syntax :**** `bit variable_name;`  
-****Example :**** `bit data;`    // single bit data    
-`bit [0:31] data`    // 32-bit data
+****Example :**** `bit data;`        
+`bit [0:31] data`    
 
 ![bit](https://user-images.githubusercontent.com/110448382/186825098-59e5284a-6a0f-4fdc-8ad6-ff434a685832.png)
 
@@ -46,7 +46,7 @@ bit is 2-state 32-bit unsigned integer which is used most often testbenches. bit
 byte is 2-state data type which is used most often testbenches. byte can be either 0 or 1 which represent a 8-bit signed integer. initial value of byte is 0.
 
 ****Syntax :**** `byte variable_name;`  
-****Example :**** `byte data;`   // 8-bit signed integer
+****Example :**** `byte data;`   
 
 ![byte](https://user-images.githubusercontent.com/110448382/186825136-81275ffc-0942-43fe-b7bf-5aa42ba24ca9.png)
 
