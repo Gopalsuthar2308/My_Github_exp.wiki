@@ -1,5 +1,8 @@
 # Repetition Operators:
 
+![repetition](https://user-images.githubusercontent.com/110448382/194774531-c8270872-9bd5-4a44-9904-a4a8dbdf1508.png)
+
+
 `property p;  `  
 `@(posedge clk) a |-> ##1 b ##1 b ##1 b;  `  
 `endproperty   `  
@@ -54,6 +57,9 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 
 
 # SVA Methods  
+
+![sva_method](https://user-images.githubusercontent.com/110448382/194774563-d15bc288-6fae-460f-b8bf-f6826411ef7f.png)
+
   
 **$rose**  
 
