@@ -3,7 +3,7 @@
 ![repetition](https://user-images.githubusercontent.com/110448382/194774531-c8270872-9bd5-4a44-9904-a4a8dbdf1508.png)
 
 
-## Consecutive repetition
+### Consecutive repetition
 
 
 `property p;  `  
@@ -29,7 +29,7 @@ with repetition operator above sequence can be re-written as,
 
   `a: assert property(p);`  
 
-**go to repetition**  
+### go to repetition  
 
 The go-to repetition operator is used to specify that a signal will match the number of times specified not necessarily on continuous clock cycles.   
   
@@ -46,7 +46,7 @@ The go-to repetition operator is used to specify that a signal will match the nu
   
 The above property checks that, if the signal “a” is high on given posedge of the clock, the signal “b” should be high for 3 clock cycles followed by “c” should be high after ”b” is high for the third time.  
 
-**Nonconsecutive repetition**  
+### Nonconsecutive repetition  
 
 This is very similar to “go to” repetition except that it does not require that the last match on the signal repetition happens in the clock cycle before the end of the entire sequence matching.   
   
@@ -67,7 +67,7 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 ![sva_method](https://user-images.githubusercontent.com/110448382/194774563-d15bc288-6fae-460f-b8bf-f6826411ef7f.png)
 
   
-**$rose**  
+### $rose  
 
 **Syntax:** 
 
@@ -83,7 +83,7 @@ returns true if the least significant bit of the expression changed to 1. Otherw
 Sequence seq_rose checks that the signal “a” transitions to a value of 1 on every positive edge of the clock. If the transition does not occur, the assertion will fail.  
   
   
-**$fell**  
+### $fell 
 
 **Syntax:** 
 
@@ -97,7 +97,7 @@ returns true if the least significant bit of the expression changed to 0. Otherw
   
 Sequence seq_fell checks that the signal “a” transitions to a value of 0 on every positive edge of the clock. If the transition does not occur, the assertion will fail.  
 
-**$stable**
+### $stable
   
 **Syntax:** 
 
@@ -111,7 +111,7 @@ returns true if the value of the expression did not change. Otherwise, it return
   
 Sequence seq_stable checks that the signal “a” is stable on every positive edge of the clock. If there is any transition occurs, the assertion will fail  
   
-**$past**    
+### $past    
   
 
 **Syntax:** 
@@ -129,7 +129,7 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
   
   
   
-**$past construct with clock gating**  
+### $past construct with clock gating  
   
 The $past construct can be used with a gating signal. on a given clock edge, the gating signal has to be true even before checking for the consequent condition.  
   
@@ -148,31 +148,39 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
     
   
  
-**Built-in system functions**  
+### Built-in system functions  
   
-**$onehot(expression)**  
+### $onehot(expression)  
 * checks that only one bit of the expression can be high on any given clock edge.
+
+**Syntax:**
 
 `a_1: assert property( @(posedge clk) $onehot(state) ); ` 
 
 Assert statement a_1 checks that the bit vector “state” is one-hot.
   
-**$onehot0(expression)** 
-* checks only one bit of the expression can be high or none of the bits can be high on any given clock edge. 
+### $onehot0(expression) 
+* checks only one bit of the expression can be high or none of the bits can be high on any given clock edge.
+
+**Syntax:** 
 
 `a_2: assert property( @(posedge clk) $onehot0(state) );  `
 
 Assert statement a_2 checks that the bit vector “state” is zero one-hot.  
  
-**$isunknown(expression)**  
+### $isunknown(expression) 
 * checks if any bit of the expression is X or Z.  
+
+**Syntax:**
 
 `a_3: assert property( @(posedge clk) $isunknown(bus) ) ;  `
 
 Assert statement a_3 checks if any bit of the vector “bus” is X or Z.  
 
-**$countones(expression)**  
+### $countones(expression)  
 * counts the number of bits that are high in a vector. 
+
+**Syntax:**
 
 `a_4: assert property( @(posedge clk) $countones(bus)> 1 );` 
 
