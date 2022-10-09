@@ -27,7 +27,11 @@ with repetition operator above sequence can be re-written as,
   `@(posedge clk) a |-> ##1 b[->3] ##1 c;`  
   `endproperty`  
 
-  `a: assert property(p);`  
+  `a: assert property(p);`
+
+
+**Example:**  
+
 
 ### go to repetition  
 
@@ -46,6 +50,9 @@ The go-to repetition operator is used to specify that a signal will match the nu
   
 The above property checks that, if the signal “a” is high on given posedge of the clock, the signal “b” should be high for 3 clock cycles followed by “c” should be high after ”b” is high for the third time.  
 
+**Example:**
+
+
 ### Nonconsecutive repetition  
 
 This is very similar to “go to” repetition except that it does not require that the last match on the signal repetition happens in the clock cycle before the end of the entire sequence matching.   
@@ -56,7 +63,7 @@ This is very similar to “go to” repetition except that it does not require t
 
 Only expressions are allowed to repeat in “go to” and “nonconsecutive” repetitions. Sequences are not allowed.
 
-
+**Example:**
 
 
 
@@ -81,6 +88,8 @@ returns true if the least significant bit of the expression changed to 1. Otherw
 `endsequence`    
 
 Sequence seq_rose checks that the signal “a” transitions to a value of 1 on every positive edge of the clock. If the transition does not occur, the assertion will fail.  
+
+**Example:**
   
   
 ### $fell 
@@ -95,7 +104,10 @@ returns true if the least significant bit of the expression changed to 0. Otherw
   `@(posedge clk) $fell(a);`  
 `endsequence`    
   
-Sequence seq_fell checks that the signal “a” transitions to a value of 0 on every positive edge of the clock. If the transition does not occur, the assertion will fail.  
+Sequence seq_fell checks that the signal “a” transitions to a value of 0 on every positive edge of the clock. If the transition does not occur, the assertion will fail.
+
+**Example:**
+
 
 ### $stable
   
@@ -111,6 +123,10 @@ returns true if the value of the expression did not change. Otherwise, it return
   
 Sequence seq_stable checks that the signal “a” is stable on every positive edge of the clock. If there is any transition occurs, the assertion will fail  
   
+
+**Example:**
+
+
 ### $past    
   
 
@@ -127,6 +143,8 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 `endproperty`  
 `a: assert property(p);`     
   
+
+**Example:**
   
   
 ### $past construct with clock gating  
@@ -146,6 +164,8 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 `a: assert property(p);`    
   
     
+
+**Example:**
   
  
 ### Built-in system functions  
@@ -158,6 +178,9 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 `a_1: assert property( @(posedge clk) $onehot(state) ); ` 
 
 Assert statement a_1 checks that the bit vector “state” is one-hot.
+
+**Example:**
+
   
 ### $onehot0(expression) 
 * checks only one bit of the expression can be high or none of the bits can be high on any given clock edge.
@@ -167,6 +190,9 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 `a_2: assert property( @(posedge clk) $onehot0(state) );  `
 
 Assert statement a_2 checks that the bit vector “state” is zero one-hot.  
+
+**Example:**
+
  
 ### $isunknown(expression) 
 * checks if any bit of the expression is X or Z.  
@@ -177,6 +203,9 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
 
 Assert statement a_3 checks if any bit of the vector “bus” is X or Z.  
 
+**Example:**
+
+
 ### $countones(expression)  
 * counts the number of bits that are high in a vector. 
 
@@ -185,6 +214,10 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 `a_4: assert property( @(posedge clk) $countones(bus)> 1 );` 
 
 Assert statement a_4 checks that the number of ones in the vector “bus” is greater than one.
+
+
+**Example:**
+
 
   
 
