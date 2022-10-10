@@ -79,7 +79,12 @@ with repetition operator above sequence can be re-written as,
 
                                    Figure.. Consecutive repetition operator output
 
+**Waveform Output:**
+
+
 ![con](https://user-images.githubusercontent.com/110448382/194813947-7ec5f1f9-ffb6-4c80-b9ce-0ed03244b90e.png)
+
+                                   Figure.. Consecutive repetition waveform output
 
 
 
@@ -147,8 +152,12 @@ The above property checks that, if the signal “a” is high on given posedge o
 
                                    Figure.. go to repetition operator output
 
+**Waveform Output:**
+
+
 ![goto](https://user-images.githubusercontent.com/110448382/194814003-9e12ddb2-139e-46df-9cef-b6551e70e27d.png)
 
+                                   Figure.. go to repetition waveform output
 
 
 ### Nonconsecutive repetition  
@@ -208,7 +217,12 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 
                                    Figure.. nonconsecutive repetition operator output
 
+**Waveform Output:**
+
+
 ![noncon](https://user-images.githubusercontent.com/110448382/194814037-0a364f41-f5d2-430c-b03d-f083d6929248.png)
+
+                                   Figure.. nonconsecutive repetition waveform output
 
 
 
@@ -281,8 +295,12 @@ Sequence seq_rose checks that the signal “a” transitions to a value of 1 on 
 
                                    Figure.. $rose method output
 
+**Waveform Output:**
+
+
 ![rose](https://user-images.githubusercontent.com/110448382/194814139-a8addf37-8d1a-4ab5-8d0f-4286af346844.png)
 
+                                   Figure.. $rose waveform output
  
   
 ### $fell 
@@ -345,8 +363,12 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
 
                                    Figure.. $fell method output
 
+**Waveform Output:**
+
+
 ![fell](https://user-images.githubusercontent.com/110448382/194814198-c225b734-0697-487a-9e71-5d3edc84ecc1.png)
 
+                                   Figure.. $fell waveform output
 
 
 ### $stable
@@ -411,8 +433,12 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
 
                                    Figure.. $stable method output
 
+**Waveform Output:**
+
+
 ![stable](https://user-images.githubusercontent.com/110448382/194814344-792d6ce6-337c-4adf-9b68-d7c52774b58c.png)
 
+                                   Figure.. $stable waveform output
 
 
 ### $past    
@@ -479,7 +505,12 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 
                                    Figure.. $past method output
 
+**Waveform Output:**
+
+
 ![past](https://user-images.githubusercontent.com/110448382/194814394-f7408f18-ba3c-47d9-acf6-3d872fb8d9c9.png)
+
+                                   Figure.. $past waveform output
 
 
   
@@ -562,8 +593,12 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 
                                    Figure.. $onehot method output
 
+**Waveform Output:**
+
+
 ![onehot](https://user-images.githubusercontent.com/110448382/194814467-d2c23d81-f00e-4909-88ff-1b2da9eb4166.png)
 
+                                   Figure.. $onehot waveform output
 
   
 ### $onehot0(expression) 
@@ -622,7 +657,12 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
 
                                    Figure.. $onehot0 method output
 
+**Waveform Output:**
+
+
 ![onehot0](https://user-images.githubusercontent.com/110448382/194814533-6fae8f09-ea1a-4c8c-8c6f-5a6e002c4305.png)
+
+                                   Figure.. $onehot0 waveform output
 
 
  
@@ -682,8 +722,12 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 
                                    Figure.. $isunknown method output
 
+**Waveform Output:**
+
+
 ![isunknown](https://user-images.githubusercontent.com/110448382/194814578-76c3ed76-fdf5-4f0a-96d9-517783e29318.png)
 
+                                   Figure.. $isunknown waveform output
 
 
 ### $countones(expression)  
@@ -743,7 +787,10 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
 
                                    Figure.. $countones method output
 
+**Waveform Output:**
+
+
 ![countones](https://user-images.githubusercontent.com/110448382/194814614-f625ae3e-bdb7-45ce-a371-09269ec71eb7.png)
 
-  
+                                   Figure.. $countones waveform output  
 
