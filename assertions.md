@@ -75,6 +75,12 @@ with repetition operator above sequence can be re-written as,
 
 **Output:** 
 
+In below figure,At 15ns a=1, and after 1 clock-cycle(##1) b =1 for 3 consecutive clock cycle.Hence , $info displayed as pass at 55ns.
+At 55ns a=1, but after 1 clock-cycle b=1 for only 2 cosecutive times. Hence $info displayed fail at 95ns.
+At 95ns a=1, but b=0 after 1 clock-cycle.Hence $info displayed fail at 105ns.
+
+
+
 ![con](https://user-images.githubusercontent.com/110448382/194801481-78f094a4-6216-4874-bb41-8034255880be.png)
 
                                    Figure.. Consecutive repetition operator output
@@ -148,6 +154,10 @@ The above property checks that, if the signal “a” is high on given posedge o
 
 **Output:**
 
+In below figure, at 15ns a=1, b can be 1 on any clock-cycle for 3 times, not necesserily on consecutive clock-cycle and c=1 after 1 clock-cycle follwed by b, but c=0 at 65ns. Hence, $info displayed fail at 75ns.
+At 85ns a=1, and b=1 for 3 times then c=1 after 1 clock-cycle(##1) i.e at 145ns. Hence, $info displayed pass at 155ns.
+
+
 ![goto](https://user-images.githubusercontent.com/110448382/194801502-de8443b9-1204-4bb9-9ba6-42cf56e3483c.png)
 
                                    Figure.. go to repetition operator output
@@ -212,6 +222,10 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 
 
 **Output:**
+
+In below figure, at 15ns a=1, b=1 for 3rd time at 55ns(not necessarily on consecutive clock-cycle) and c can be 1 at any clock-cycle after 1 clock-cycle(##1) delay.Hence, $info displayed Pass at 85ns.
+At 95ns a=1 and b=1 for 3rd time at 135ns and c=1 at 145ns.Hence $info displayed Pass at 155ns.
+
 
 ![noncon](https://user-images.githubusercontent.com/110448382/194801519-008f6fea-e659-451f-b08f-f6d002797ac8.png)
 
@@ -291,6 +305,12 @@ Sequence seq_rose checks that the signal “a” transitions to a value of 1 on 
  
 **Output:**
 
+In below figure, a=1 at 15ns but b=0 as it was before.Hence, $info displayed Fail at 25ns.
+At 55ns a=1 and b transitioned to 1 (prviously b=0 at 45ns). Hence, $info displayed Pass at 65ns
+
+
+
+
 ![rose](https://user-images.githubusercontent.com/110448382/194801539-8b896ded-6853-4d69-b6f1-ab61f222fa4c.png)
 
                                    Figure.. $rose method output
@@ -358,6 +378,10 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
      endmodule  
 
 **Output:**
+
+In below figure, a=1 at 15ns but b=0 as it was.Hence $info displayed as Fail at 25ns.
+At 35ns a=1 and b transitioned from 1 to 0 (previosly b=1 at 25ns).Hence, $info displayed as Pass at 45ns.
+
 
 ![fell](https://user-images.githubusercontent.com/110448382/194803984-3f0a1ca5-ae11-4df4-8199-f948f97adead.png)
 
@@ -428,6 +452,10 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
 
 
 **Output:**
+
+In below figure, a=1 at 15ns and b=0 as it was in previous cycle.Hence, $info displayed Pass at 25ns.
+At 35ns a=1 but b transitioned from 0 to 1.Hence, $info displayed as Fail at 45ns.
+
 
 ![stable](https://user-images.githubusercontent.com/110448382/194804045-6724feef-d759-4502-a3b1-24b0b6e59002.png)
 
@@ -500,6 +528,10 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 
   
 **Output:**
+
+In below figure, a=1 at 15ns,but b was not 1 in 2 clock-cycles before that. Hence, $info displayed as Fail at 25ns.
+At 35ns a=1 and 2 clock-cycles before that b =1 i.e at 15ns. Hence, $info displayed Pass at 45.
+
 
 ![past](https://user-images.githubusercontent.com/110448382/194804066-b2be8466-c55d-4ef7-9494-74199e9ad333.png)
 
@@ -589,6 +621,10 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 
 **Output:**
 
+In below figure, a=1 at 15ns and only one bit of b is high(i.e b=00100). Hence, $info displayed Pass at 25ns.
+At 75ns a=1 but two bits of b are high(i.e b=11000). Hence, $info displayed as Fail at 85ns.
+
+
 ![onehot](https://user-images.githubusercontent.com/110448382/194804121-320289a7-9ef5-4cdb-902c-ab73e87695b0.png)
 
                                    Figure.. $onehot method output
@@ -652,6 +688,10 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
      endmodule  
 
 **Output:**
+
+In below figure, a=1 at 15ns and only one bit of b is high(which is allowed in $onehot0). Hence, $info displayed Pass at 25ns.
+At 75ns a=1 but two bits of b are high (which is not allowed in $onehot0). Hnece, $info displayed as Fail at 85ns.
+
 
 ![onehot0](https://user-images.githubusercontent.com/110448382/194804137-f8be0421-9e90-4b95-9ccb-088e9b6dc981.png)
 
@@ -718,6 +758,10 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 
 **Output:**
 
+In below figure, a=1 at 15ns and one bit of b is unknown(i.e x). Hence, $info displayed Pass at 25ns.
+At 115ns a=1 but none of the bits of b are unkown. Hence, $info displayed Fail at 125ns.
+
+
 ![isunknown](https://user-images.githubusercontent.com/110448382/194804161-3e0a51e4-20ba-4aeb-8f7d-0f3a4cdd95b5.png)
 
                                    Figure.. $isunknown method output
@@ -782,6 +826,10 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
      endmodule  
 
 **Output:**
+
+in below figure, a=1 at 15ns but one of the bits of b is unknown. Hence, $info displayed Fail at 25ns.
+At 135 a=1 and one of the bits of b is high. Hence, $info displayed Pass at 145ns.
+
 
 ![countones](https://user-images.githubusercontent.com/110448382/194804182-16e883e6-0c10-48d2-b833-a23498f9de45.png)
 
