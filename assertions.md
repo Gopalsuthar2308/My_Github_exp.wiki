@@ -319,6 +319,8 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
  
      endmodule  
 
+**Output:**
+
 
 
 ### $stable
@@ -375,6 +377,10 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
            $info("Fail");  
  
      endmodule  
+
+
+**Output:**
+
 
 
 
@@ -436,6 +442,9 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
      endmodule  
 
   
+**Output:**
+
+
   
 ### $past construct with clock gating  
   
@@ -510,6 +519,8 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
  
      endmodule  
 
+**Output:**
+
 
   
 ### $onehot0(expression) 
@@ -562,6 +573,8 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
  
      endmodule  
 
+**Output:**
+
 
  
 ### $isunknown(expression) 
@@ -613,6 +626,8 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
            $info("Fail");  
  
      endmodule  
+
+**Output:**
 
 
 
@@ -667,7 +682,7 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
  
      endmodule  
 
-
+**Output:**
 
   
 
