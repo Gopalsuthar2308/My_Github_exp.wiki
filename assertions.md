@@ -69,7 +69,12 @@ with repetition operator above sequence can be re-written as,
          else  
            $info("Fail");  
    
-    endmodule    
+    endmodule   
+
+**Output:** 
+
+![con](https://user-images.githubusercontent.com/110448382/194801481-78f094a4-6216-4874-bb41-8034255880be.png)
+
 
 
 ### go to repetition  
@@ -130,6 +135,11 @@ The above property checks that, if the signal “a” is high on given posedge o
      endmodule  
 
 
+**Output:**
+
+![goto](https://user-images.githubusercontent.com/110448382/194801502-de8443b9-1204-4bb9-9ba6-42cf56e3483c.png)
+
+
 
 ### Nonconsecutive repetition  
 
@@ -182,7 +192,9 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
      endmodule  
 
 
+**Output:**
 
+![noncon](https://user-images.githubusercontent.com/110448382/194801519-008f6fea-e659-451f-b08f-f6d002797ac8.png)
 
 
 
@@ -246,7 +258,12 @@ Sequence seq_rose checks that the signal “a” transitions to a value of 1 on 
  
      endmodule  
 
-  
+ 
+**Output:**
+
+![rose](https://user-images.githubusercontent.com/110448382/194801539-8b896ded-6853-4d69-b6f1-ab61f222fa4c.png)
+
+ 
   
 ### $fell 
 
