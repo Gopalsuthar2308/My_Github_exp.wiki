@@ -487,7 +487,7 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 
     module onehot;  
      bit clk,a;  
-     logic b;  
+     logic [4:0] b;  
  
      always #5 clk = ~clk; //clock generation  
  
@@ -543,7 +543,7 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
 
     module onehot0;  
      bit clk,a;  
-     logic b;  
+     logic [4:0] b;  
  
      always #5 clk = ~clk; //clock generation  
  
@@ -599,7 +599,7 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 
     module isunknown;  
      bit clk,a;  
-     logic b;  
+     logic [4:0] b;  
  
      always #5 clk = ~clk; //clock generation  
  
@@ -656,7 +656,7 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
 
     module countones;  
      bit clk,a;  
-     logic b;  
+     logic [4:0] b;  
  
      always #5 clk = ~clk; //clock generation  
  
