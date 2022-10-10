@@ -153,7 +153,7 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 
 **Example:**
 
-    module goto_repetition;  
+    module nonconsecutive_repetition;  
      bit clk,a,b,c;   
  
      always #5 clk = ~clk; //clock generation  
