@@ -411,7 +411,7 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
  
      //property definition  
      property p;  
-       @(posedge clk) a |-> ($past(b) == 1);  
+       @(posedge clk) a |-> ($past(b,2) == 1);  
      endproperty  
      
      //calling assert property  
@@ -643,7 +643,7 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
  
      //property definition  
      property p;  
-       @(posedge clk) a |-> $countones(b);  
+       @(posedge clk) a |-> ($countones(b) == 4);  
      endproperty  
      
      //calling assert property  
