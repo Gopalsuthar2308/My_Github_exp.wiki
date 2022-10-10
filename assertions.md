@@ -321,6 +321,7 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
 
 **Output:**
 
+![fell](https://user-images.githubusercontent.com/110448382/194803984-3f0a1ca5-ae11-4df4-8199-f948f97adead.png)
 
 
 ### $stable
@@ -380,6 +381,8 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
 
 
 **Output:**
+
+![stable](https://user-images.githubusercontent.com/110448382/194804045-6724feef-d759-4502-a3b1-24b0b6e59002.png)
 
 
 
@@ -443,6 +446,8 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 
   
 **Output:**
+
+![past](https://user-images.githubusercontent.com/110448382/194804066-b2be8466-c55d-4ef7-9494-74199e9ad333.png)
 
 
   
@@ -521,6 +526,8 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 
 **Output:**
 
+![onehot](https://user-images.githubusercontent.com/110448382/194804121-320289a7-9ef5-4cdb-902c-ab73e87695b0.png)
+
 
   
 ### $onehot0(expression) 
@@ -574,6 +581,8 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
      endmodule  
 
 **Output:**
+
+![onehot0](https://user-images.githubusercontent.com/110448382/194804137-f8be0421-9e90-4b95-9ccb-088e9b6dc981.png)
 
 
  
@@ -629,6 +638,8 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 
 **Output:**
 
+![isunknown](https://user-images.githubusercontent.com/110448382/194804161-3e0a51e4-20ba-4aeb-8f7d-0f3a4cdd95b5.png)
+
 
 
 ### $countones(expression)  
@@ -683,6 +694,8 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
      endmodule  
 
 **Output:**
+
+![countones](https://user-images.githubusercontent.com/110448382/194804182-16e883e6-0c10-48d2-b833-a23498f9de45.png)
 
   
 
