@@ -209,8 +209,7 @@ Sequence seq_rose checks that the signal “a” transitions to a value of 1 on 
 **Example:**
 
     module rose;  
-     bit clk,a;  
-     logic b;  
+     bit clk,a,b;    
  
      always #5 clk = ~clk; //clock generation  
  
@@ -266,8 +265,7 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
 **Example:**
 
     module fell;  
-     bit clk,a;  
-     logic b;  
+     bit clk,a,b;   
  
      always #5 clk = ~clk; //clock generation  
  
@@ -324,8 +322,7 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
 **Example:**
 
     module stable;  
-     bit clk,a;  
-     logic b;  
+     bit clk,a,b;    
  
      always #5 clk = ~clk; //clock generation  
  
@@ -384,8 +381,7 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 **Example:**
 
     module past;  
-     bit clk,a;  
-     logic b;  
+     bit clk,a,b;  
  
      always #5 clk = ~clk; //clock generation  
  
