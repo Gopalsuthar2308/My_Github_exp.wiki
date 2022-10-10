@@ -238,6 +238,7 @@ At 95ns a=1 and b=1 for 3rd time at 135ns and c=1 at 145ns.Hence $info displayed
 
                                    Figure.. nonconsecutive repetition waveform output
 
+---
 
 
 # SVA Methods  
@@ -842,3 +843,5 @@ At 135 a=1 and one of the bits of b is high. Hence, $info displayed Pass at 145n
 
                                    Figure.. $countones waveform output  
 
+
+---
