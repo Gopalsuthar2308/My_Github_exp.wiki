@@ -74,6 +74,7 @@ with repetition operator above sequence can be re-written as,
 **Output:** 
 
 ![con](https://user-images.githubusercontent.com/110448382/194801481-78f094a4-6216-4874-bb41-8034255880be.png)
+![con](https://user-images.githubusercontent.com/110448382/194813947-7ec5f1f9-ffb6-4c80-b9ce-0ed03244b90e.png)
 
 
 
@@ -138,6 +139,7 @@ The above property checks that, if the signal “a” is high on given posedge o
 **Output:**
 
 ![goto](https://user-images.githubusercontent.com/110448382/194801502-de8443b9-1204-4bb9-9ba6-42cf56e3483c.png)
+![goto](https://user-images.githubusercontent.com/110448382/194814003-9e12ddb2-139e-46df-9cef-b6551e70e27d.png)
 
 
 
@@ -195,6 +197,7 @@ Only expressions are allowed to repeat in “go to” and “nonconsecutive” r
 **Output:**
 
 ![noncon](https://user-images.githubusercontent.com/110448382/194801519-008f6fea-e659-451f-b08f-f6d002797ac8.png)
+![noncon](https://user-images.githubusercontent.com/110448382/194814037-0a364f41-f5d2-430c-b03d-f083d6929248.png)
 
 
 
@@ -262,6 +265,7 @@ Sequence seq_rose checks that the signal “a” transitions to a value of 1 on 
 **Output:**
 
 ![rose](https://user-images.githubusercontent.com/110448382/194801539-8b896ded-6853-4d69-b6f1-ab61f222fa4c.png)
+![rose](https://user-images.githubusercontent.com/110448382/194814139-a8addf37-8d1a-4ab5-8d0f-4286af346844.png)
 
  
   
@@ -322,6 +326,8 @@ Sequence seq_fell checks that the signal “a” transitions to a value of 0 on 
 **Output:**
 
 ![fell](https://user-images.githubusercontent.com/110448382/194803984-3f0a1ca5-ae11-4df4-8199-f948f97adead.png)
+![fell](https://user-images.githubusercontent.com/110448382/194814198-c225b734-0697-487a-9e71-5d3edc84ecc1.png)
+
 
 
 ### $stable
@@ -383,7 +389,7 @@ Sequence seq_stable checks that the signal “a” is stable on every positive e
 **Output:**
 
 ![stable](https://user-images.githubusercontent.com/110448382/194804045-6724feef-d759-4502-a3b1-24b0b6e59002.png)
-
+![stable](https://user-images.githubusercontent.com/110448382/194814344-792d6ce6-337c-4adf-9b68-d7c52774b58c.png)
 
 
 
@@ -448,6 +454,7 @@ Below Property checks that, in the given positive clock edge, if the “b” is 
 **Output:**
 
 ![past](https://user-images.githubusercontent.com/110448382/194804066-b2be8466-c55d-4ef7-9494-74199e9ad333.png)
+![past](https://user-images.githubusercontent.com/110448382/194814394-f7408f18-ba3c-47d9-acf6-3d872fb8d9c9.png)
 
 
   
@@ -527,6 +534,7 @@ Assert statement a_1 checks that the bit vector “state” is one-hot.
 **Output:**
 
 ![onehot](https://user-images.githubusercontent.com/110448382/194804121-320289a7-9ef5-4cdb-902c-ab73e87695b0.png)
+![onehot](https://user-images.githubusercontent.com/110448382/194814467-d2c23d81-f00e-4909-88ff-1b2da9eb4166.png)
 
 
   
@@ -583,6 +591,7 @@ Assert statement a_2 checks that the bit vector “state” is zero one-hot.
 **Output:**
 
 ![onehot0](https://user-images.githubusercontent.com/110448382/194804137-f8be0421-9e90-4b95-9ccb-088e9b6dc981.png)
+![onehot0](https://user-images.githubusercontent.com/110448382/194814533-6fae8f09-ea1a-4c8c-8c6f-5a6e002c4305.png)
 
 
  
@@ -639,6 +648,7 @@ Assert statement a_3 checks if any bit of the vector “bus” is X or Z.
 **Output:**
 
 ![isunknown](https://user-images.githubusercontent.com/110448382/194804161-3e0a51e4-20ba-4aeb-8f7d-0f3a4cdd95b5.png)
+![isunknown](https://user-images.githubusercontent.com/110448382/194814578-76c3ed76-fdf5-4f0a-96d9-517783e29318.png)
 
 
 
@@ -696,6 +706,7 @@ Assert statement a_4 checks that the number of ones in the vector “bus” is g
 **Output:**
 
 ![countones](https://user-images.githubusercontent.com/110448382/194804182-16e883e6-0c10-48d2-b833-a23498f9de45.png)
+![countones](https://user-images.githubusercontent.com/110448382/194814614-f625ae3e-bdb7-45ce-a371-09269ec71eb7.png)
 
   
 
