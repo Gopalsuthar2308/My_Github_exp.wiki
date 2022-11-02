@@ -73,6 +73,7 @@
 
 Below figure shows the output of Driver sequence handshake mechanism using start_item and finish_item methods inside sequence class.  
 
-![get_next1](https://user-images.githubusercontent.com/110443214/199060068-fda57227-0de5-4c64-a918-55a3bf7fab0d.png)
+![start_finish1](https://user-images.githubusercontent.com/110448382/199453238-7fe0b164-79d9-44a9-a10f-176c1f10ebf6.png)
 
-                                 Figure.8.Output of sequence driver handshake mechanism using get_next and item_done
+
+                                 Figure.7.Output of sequence driver handshake mechanism
