@@ -2,6 +2,7 @@
 
 ![Write transfer with wait states](https://user-images.githubusercontent.com/110448382/206107560-0276f6d1-f4ae-4848-9d61-68e139231999.png)
 
+                        Figure no. : Write transfer with wait states
 
 
 From T1 to T2 all the signals are LOW so this state is **IDLE** state.  
