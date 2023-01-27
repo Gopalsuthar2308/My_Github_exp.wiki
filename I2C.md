@@ -25,7 +25,7 @@ Block Diagram:
 here in block diagram 5 device connected to the same I2C bus.
 R1 and R2 are the pull-up register which required for I2c devices to communicate properly.
 
-SCL : clock signal loine (serial clock used for all data communication)
+SCL : clock signal line (serial clock used for all data communication)  
 SDA : data signal line (serial data)
 
 
