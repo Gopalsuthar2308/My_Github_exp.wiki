@@ -25,9 +25,14 @@ Block Diagram:
 here in block diagram 5 device connected to the same I2C bus.
 R1 and R2 are the pull-up register which required for I2c devices to communicate properly.
 
-SCL : clock signal line (serial clock used for all data communication)  
-SDA : data signal line (serial data)
+**SCL :** clock signal line (serial clock used for all data communication)  
+**SDA :** data signal line (serial data)
 
 
-Low speed 
-Max speed 5 Mbps
+**I2c communication speed :**  
+
+-> Standard Mode : 100 Kbps  
+-> Fast Mode : 400 Kbps  
+-> Fast Mode Plus : 1 Mbps  
+-> High-Speed Mode : 3.4 Mbps  
+-> Ultra Fast Mode : 5 Mbps  
