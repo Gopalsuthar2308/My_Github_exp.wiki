@@ -4,7 +4,9 @@ I2C is serial communication and synchronous protocol, that allows a master to in
 I2c connect many peripherals which is work as slow speed, its normally used for short distance communication means communication within same circuit board.
 
 
-![Introduction-to-I2C-Single-Master-Single-Slave](https://user-images.githubusercontent.com/110448382/215074344-ddfa87dd-5762-4a2e-8f6c-566e62df37c6.png)
+![basic_i2c](https://user-images.githubusercontent.com/110448382/215161279-772dc9cf-ac97-42cf-ac49-fb8c64da4534.png)  
+
+                         Figure 1: Basics of I2C communication protocol
 
 
 I2C is a Bi-directional bus, meaning the master can both write to the slave and read from the slave.  
@@ -14,7 +16,10 @@ it is half duplex (either master or slave can send data at same time through SDA
 
 
 Block Diagram: 
-![I2C-Communication-How-It-Works](https://user-images.githubusercontent.com/110448382/215074409-972b5669-fd60-4088-a24a-7211e42a4a4c.png)
+![diagram_i2c](https://user-images.githubusercontent.com/110448382/215161366-b939f561-fb2a-4e80-bab1-8fbc83b4268b.png)  
+
+                         Figure 2: Diagram of I2C communication protocol
+
 
 
 here in block diagram 5 device connected to the same I2C bus.
