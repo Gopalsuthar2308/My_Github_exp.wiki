@@ -23,7 +23,8 @@ Block Diagram:
 
 
 here in block diagram 5 device connected to the same I2C bus.
-R1 and R2 are the pull-up register which required for I2c devices to communicate properly.
+R1 and R2 are the pull-up register which required for I2c devices to communicate properly.  
+If address width is 7-bit then we can have 128 slave addresses or if 10-bit then we can have 1024 slave addresses.
 
 **SCL :** clock signal line (serial clock used for all data communication)  
 **SDA :** data signal line (serial data)
