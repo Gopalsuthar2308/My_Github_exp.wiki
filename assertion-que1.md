@@ -38,3 +38,12 @@
 
 
 If start bit is high then it will check o_ovf within range 2 to 20, if o_ovf is low then it will consecutive repetition o_ovf low value, if i_ovf is high then check o_ovf is transitions high or not using $rose.
+
+**output:**
+
+![assrt_q1_out](https://user-images.githubusercontent.com/110448382/220461850-bb6f6d38-6c6a-4522-822f-c1e648808f74.png)
+
+
+**waveform:**
+
+![assrt_q1_wave](https://user-images.githubusercontent.com/110448382/220461918-81c2b9cf-1354-43e0-abf2-fcd79e674a12.png)
