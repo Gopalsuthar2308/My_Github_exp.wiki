@@ -47,3 +47,8 @@ If start bit is high then it will check o_ovf within range 2 to 20, if o_ovf is 
 **waveform:**
 
 ![assrt_q1_wave](https://user-images.githubusercontent.com/110448382/220461918-81c2b9cf-1354-43e0-abf2-fcd79e674a12.png)
+
+
+**EDA link:**
+
+https://www.edaplayground.com/x/rbs_
