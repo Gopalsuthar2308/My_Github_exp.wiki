@@ -22,6 +22,45 @@ One more thing to note down is "The implication construct can be used only with 
 
 
 
+Implication operator (|->) is similar to if condition. The LHS of implication is antecedent and RHS is consequence.
+
+Implication operator evaluates consequence only when antecedent is true. If no antecedent is found the implication returns vacuous (notional) pass.
+
+##0 checks if an expression is occurred in same clock cycle or not..
+
+Eg:- In a##0b, error condition is when:
+
+If a is true and b doesn't occur at same posedge
+After start of assertion, whenever a is not true, it will throw an error
+In a|->b , error condition is when:
+
+Only if a is true and b doesn't occur at same posedge
+
+
+
+
+
+
+When dealing with SystemVerilog Assertions, always think in terms of sequences (if you have done VMM/UVM based simulation, it will be even more easier to connect).
+
+If a and b are two sequence of event, then
+
+a |-> b means sequence b should be triggered when sequence a
+a ##0 b means that sequence a and b should happen simultaneously
+
+
+
+
+The bigest difference between these two constructs is that |-> is an overlapping implication property operator, and ##0 is an overlapping sequence operator. That has ramifications on where you can use these operators, and what can appear on the LHS and RHS of these operators.
+
+
+
+
+
+
+
+
+
 
 
 # Repetition Operators:
