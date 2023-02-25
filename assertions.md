@@ -1,3 +1,29 @@
+# What is difference between |-> and ##0 ?
+
+a -> b means "if a is true then b should be true" (useful).
+
+This does not and is usually not very useful:
+
+a ##0 b means "a and b should be both true at all times" (not very useful).
+
+
+a ##0 b: In this expression if a is not asserted then it shows failure.
+When a is asserted(1) and on same time stamp b is not asserted then also shows failure.
+
+a |-> b: In this expression if a is asserted and b is not asserted then it will show a failure.
+If a is not asserted then it is not going to check whether b is asserted or not. This behavior is different than a ##0 b.
+
+If you apply different inputs data then you can see that expression a ##0 b will give you more failure than a |-> b. Reason for same is already explained above.
+
+One more thing to note down is "The implication construct can be used only with property definitions. It cannot be used in sequences."
+
+
+
+
+
+
+
+
 # Repetition Operators:
 
 ![repetition](https://user-images.githubusercontent.com/110448382/194774531-c8270872-9bd5-4a44-9904-a4a8dbdf1508.png)
