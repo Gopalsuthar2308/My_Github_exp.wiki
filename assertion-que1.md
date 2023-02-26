@@ -1,41 +1,134 @@
-    module asertion_ex;
-      bit clk,start,o_ovf,i_ovf;
-  
-      always #2 clk = ~clk; //clock generation
-  
-      initial begin
-            start=0; i_ovf=0; o_ovf=1;
-        #6  start=0; i_ovf=0; o_ovf=1;  //6  
-        #6  start=1; i_ovf=0; o_ovf=1;  //12
-        #10 start=0; i_ovf=0; o_ovf=0;  //22
-        #10 start=0; i_ovf=0; o_ovf=0;  //32
-        #10 start=0; i_ovf=0; o_ovf=0;  //42
-        #10 start=0; i_ovf=0; o_ovf=0;  //52
-        #10 start=0; i_ovf=1; o_ovf=1;  //62
-        #10 start=0; i_ovf=0; o_ovf=0;  //72
-        #10 start=0; i_ovf=0; o_ovf=0;  //82
-        #10;
-        $finish;
-      end
+module assertion_test;
 
-      // property definition
-      property p;
-        @(posedge clk) start |-> ##[2:20] (!o_ovf)[*1:$] 
-    			   	 ##[0:$] (i_ovf && $rose(o_ovf));
-      endproperty 
+  logic clk;
+  logic start,i_vof,o_vof;
+
+  // CLock generation
+  always
+    #5 clk = ~clk;
+
+  initial begin
+    clk =0 ; start =0;
+    i_vof = 0;
+    o_vof = 1;
+
+    //drive_ovf1(15);  //same time i_vof & o_vof high
+    drive_ovf2(15);  //o_vof high before i_vof
+    //drive_ovf3(22);  //o_vof low after 20 cycles
+    //drive_ovf4(10);  //o_vof high after i_vof
+    #200 $finish();
+  end
+ 
+  property ovf_check;
+    @(posedge clk) $rose(start) |-> o_vof ##0 first_match(##[2:20] $fell(o_vof))
+    								##1 !o_vof[*1:$] ##1 o_vof ##0 $rose(i_vof);
+  endproperty: ovf_check
+ 
+  OVF_CHECK : assert property (ovf_check)
+    			$display("PASS @ %0t", $time);
+    			else
+                  $error("OVF_CHECK failed @ %0t", $time);
   
-     //calling assert property
-       a_1: assert property(p)
-         $info("pass");
-         else
-          $info("fail");
+  task drive_ovf1(int count);
+    //sce -1
+    repeat(2) begin
+      @(posedge clk);
+    end
+    start <= 1;
+ 
+    repeat(count) begin
+      @(posedge clk);
+    end
+    o_vof <= 0;
+
+    repeat(3) begin
+      @(posedge clk);
+    end
+    i_vof <= 1;
+    o_vof <= 1;
+
+  endtask: drive_ovf1
     
-      //wave dump
-      initial begin 
-        $dumpfile("dump.vcd"); $dumpvars;
-      end
-    endmodule
+  task drive_ovf2(int count);
+    //sce -2
+    repeat(2) begin
+      @(posedge clk);
+    end
+    start <= 1;
+ 
+    repeat(count) begin
+      @(posedge clk);
+    end
+    o_vof <= 0;
 
+    repeat(3) begin
+      @(posedge clk);
+    end
+    //i_vof <= 1;
+    o_vof <= 1;
+  
+    repeat(2) begin
+      @(posedge clk);
+    end
+    i_vof <= 1;
+    //o_vof <= 1;
+
+  endtask: drive_ovf2
+    
+  task drive_ovf3(int count);
+    //sce -3
+    repeat(2) begin
+      @(posedge clk);
+    end
+    start <= 1;
+ 
+    repeat(count) begin
+      @(posedge clk);
+    end
+      o_vof <= 0;
+
+    repeat(3) begin
+      @(posedge clk);
+    end
+    i_vof <= 1;
+    o_vof <= 1;
+
+  endtask: drive_ovf3
+    
+  task drive_ovf4(int count);
+    //sce -4
+    repeat(2) begin
+      @(posedge clk);
+    end
+    start <= 1;
+ 
+    repeat(count) begin
+      @(posedge clk);
+    end
+    o_vof <= 0;
+
+    repeat(3) begin
+      @(posedge clk);
+    end
+    i_vof <= 1;
+    //o_vof <= 1;
+  
+    repeat(2) begin
+      @(posedge clk);
+    end
+    //i_vof <= 1;
+    o_vof <= 1;
+
+  endtask: drive_ovf4
+    
+    
+ 
+  initial begin
+    $dumpfile("dump.vcd");
+    $dumpvars();
+  end
+
+endmodule : assertion_test
 
 If start bit is high then it will check o_ovf within range 2 to 20, if o_ovf is low then it will consecutive repetition o_ovf low value, if i_ovf is high then check o_ovf is transitions high or not using $rose.
 
