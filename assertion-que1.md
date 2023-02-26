@@ -131,48 +131,39 @@ In this code first it will check If start bit is high then same clock it will ch
 In this case start bit high @ 35, after o_ovf fell @ 175, o_ovf and i_ovf both high @ 205 so it will pass that cycle, check output and waveform, 
  
 **output:**
+![Same1](https://user-images.githubusercontent.com/110448382/221415049-6b1028a5-2d5a-4c63-8539-5b2458e7f7f0.png)
+
 
 **waveform:**
+![Same](https://user-images.githubusercontent.com/110448382/221415075-75709cec-2951-474d-99f3-e0b89d67c6b2.png)
+
 
 
 **case 2: o_ovf high before i_ovf**  
 
-In this case start bit high @ 35, after o_ovf fell @ 175, after o_ovf high @ 205 but i_ovf high @ 215 so it throw failure @ 205 check output and waveform, 
+In this case start bit high @ 35, after o_ovf fell @ 175, after o_ovf high @ 205 but i_ovf high @ 215 so it will fail @ 205 check output and waveform, 
+ 
+**output:**
+![o_before1](https://user-images.githubusercontent.com/110448382/221415096-8f068ddf-06b5-4cec-8bbc-8a7932e2f87a.png)
+
+
+**waveform:**
+![o_before](https://user-images.githubusercontent.com/110448382/221415111-d32cc532-03a2-44ca-8968-2c91890eb79b.png)
+
+
+
+**case 3: o_ovf felling after range**  
+
+In this case start bit high @ 35, after o_ovf felling after range @ 245 so it will fail @ 225 check output and waveform, 
  
 **output:**
 
 **waveform:**
 
+**case 4: i_ovf high before o_ovf**  
 
-**case 3: o_ovf felling after range**
+In this case start bit high @ 35, after o_ovf fell @ 125, after o_ovf high @ 175 but same cycle i_ovf not transition high so it will fail @ 175 check output and waveform, 
  
 **output:**
 
 **waveform:**
-
-**case 4: i_ovf high before o_ovf**
- 
-**output:**
-
-**waveform:**
-
-
-In this code firstly we were initiating the value 1 to the start and o_ouf both variables.  
-then at 20 ns o_ouf we were made zero and this continuously went to 210 ns then we were making both variables of the i_ouf and o_outf
-to 1.
-we wrote 3 assertions sequences in there initiating the variable of the start,o_ouf, and i_ouf variables.
-in the assertions property we were using nonoverlapping conditions in there we wrote conditions like after the start variable is high then 2ns to 20ns o_ouf also high and the i_ouf variable also follows the same as the o_ouf variable. like after 235ns assertions is passed.
-
-**output:**
-
-![assrt_q1_out](https://user-images.githubusercontent.com/110448382/220461850-bb6f6d38-6c6a-4522-822f-c1e648808f74.png)
-
-
-**waveform:**
-
-![assrt_q1_wave](https://user-images.githubusercontent.com/110448382/220461918-81c2b9cf-1354-43e0-abf2-fcd79e674a12.png)
-
-
-**EDA link:**
-
-https://www.edaplayground.com/x/rbs_
