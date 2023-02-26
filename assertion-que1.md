@@ -1,134 +1,128 @@
-module assertion_test;
+    module assertion_test;
 
-  logic clk;
-  logic start,i_vof,o_vof;
+      logic clk;
+      logic start,i_ovf,o_ovf;
 
-  // CLock generation
-  always
-    #5 clk = ~clk;
+      // CLock generation
+      always
+        #5 clk = ~clk;
 
-  initial begin
-    clk =0 ; start =0;
-    i_vof = 0;
-    o_vof = 1;
+      initial begin
+        clk =0 ; start =0;
+        i_ovf = 0;
+        o_ovf = 1;
 
-    //drive_ovf1(15);  //same time i_vof & o_vof high
-    drive_ovf2(15);  //o_vof high before i_vof
-    //drive_ovf3(22);  //o_vof low after 20 cycles
-    //drive_ovf4(10);  //o_vof high after i_vof
-    #200 $finish();
-  end
+        //drive_ovf1(15);  //same time i_ovf & o_ovf high
+        drive_ovf2(15);  //o_ovf high before i_ovf
+        //drive_ovf3(22);  //o_ovf low after 20 cycles
+        //drive_ovf4(10);  //o_ovf high after i_ovf
+        #200 $finish();
+      end
  
-  property ovf_check;
-    @(posedge clk) $rose(start) |-> o_vof ##0 first_match(##[2:20] $fell(o_vof))
-    								##1 !o_vof[*1:$] ##1 o_vof ##0 $rose(i_vof);
-  endproperty: ovf_check
+      property ovf_check;
+        @(posedge clk) $rose(start) |-> o_ovf ##0 first_match(##[2:20] $fell(o_ovf))
+    								##1 !o_ovf[*1:$] ##1 o_ovf ##0 $rose(i_ovf);
+      endproperty: ovf_check
  
-  OVF_CHECK : assert property (ovf_check)
-    			$display("PASS @ %0t", $time);
-    			else
-                  $error("OVF_CHECK failed @ %0t", $time);
+      OVF_CHECK : assert property (ovf_check)
+    	            $display("OVF CHECK PASS @ %0t", $time);
+    		    else
+                      $error("OVF_CHECK failed @ %0t", $time);
   
-  task drive_ovf1(int count);
-    //sce -1
-    repeat(2) begin
-      @(posedge clk);
-    end
-    start <= 1;
+      task drive_ovf1(int count);
+        //sce -1
+        repeat(2) begin
+          @(posedge clk);
+        end
+        start <= 1;
  
-    repeat(count) begin
-      @(posedge clk);
-    end
-    o_vof <= 0;
+        repeat(count) begin
+          @(posedge clk);
+        end
+        o_ovf <= 0;
 
-    repeat(3) begin
-      @(posedge clk);
-    end
-    i_vof <= 1;
-    o_vof <= 1;
+        repeat(3) begin
+          @(posedge clk);
+        end
+        i_ovf <= 1;
+        o_ovf <= 1;
 
-  endtask: drive_ovf1
+      endtask: drive_ovf1
     
-  task drive_ovf2(int count);
-    //sce -2
-    repeat(2) begin
-      @(posedge clk);
-    end
-    start <= 1;
+      task drive_ovf2(int count);
+        //sce -2
+        repeat(2) begin
+          @(posedge clk);
+        end
+        start <= 1;
  
-    repeat(count) begin
-      @(posedge clk);
-    end
-    o_vof <= 0;
+        repeat(count) begin
+          @(posedge clk);
+        end
+        o_ovf <= 0;
 
-    repeat(3) begin
-      @(posedge clk);
-    end
-    //i_vof <= 1;
-    o_vof <= 1;
+        repeat(3) begin
+          @(posedge clk);
+        end
+        o_ovf <= 1;
   
-    repeat(2) begin
-      @(posedge clk);
-    end
-    i_vof <= 1;
-    //o_vof <= 1;
+        repeat(2) begin
+          @(posedge clk);
+        end
+        i_ovf <= 1;
 
-  endtask: drive_ovf2
+      endtask: drive_ovf2
     
-  task drive_ovf3(int count);
-    //sce -3
-    repeat(2) begin
-      @(posedge clk);
-    end
-    start <= 1;
+      task drive_ovf3(int count);
+        //sce -3
+        repeat(2) begin
+          @(posedge clk);
+        end
+        start <= 1;
  
-    repeat(count) begin
-      @(posedge clk);
-    end
-      o_vof <= 0;
+        repeat(count) begin
+          @(posedge clk);
+        end
+        o_ovf <= 0;
 
-    repeat(3) begin
-      @(posedge clk);
-    end
-    i_vof <= 1;
-    o_vof <= 1;
+        repeat(3) begin
+          @(posedge clk);
+        end
+        i_ovf <= 1;
+        o_ovf <= 1;
 
-  endtask: drive_ovf3
+      endtask: drive_ovf3
     
-  task drive_ovf4(int count);
-    //sce -4
-    repeat(2) begin
-      @(posedge clk);
-    end
-    start <= 1;
+      task drive_ovf4(int count);
+        //sce -4
+        repeat(2) begin
+          @(posedge clk);
+        end
+        start <= 1;
  
-    repeat(count) begin
-      @(posedge clk);
-    end
-    o_vof <= 0;
+        repeat(count) begin
+          @(posedge clk);
+        end
+        o_ovf <= 0;
 
-    repeat(3) begin
-      @(posedge clk);
-    end
-    i_vof <= 1;
-    //o_vof <= 1;
-  
-    repeat(2) begin
-      @(posedge clk);
-    end
-    //i_vof <= 1;
-    o_vof <= 1;
+        repeat(3) begin
+          @(posedge clk);
+        end
+        i_ovf <= 1;
+          
+        repeat(2) begin
+          @(posedge clk);
+        end
+        o_ovf <= 1;
 
-  endtask: drive_ovf4
+      endtask: drive_ovf4
     
-    
- 
-  initial begin
-    $dumpfile("dump.vcd");
-    $dumpvars();
-  end
+      initial begin
+        $dumpfile("dump.vcd");
+        $dumpvars();
+      end
 
-endmodule : assertion_test
+    endmodule : assertion_test
 
 If start bit is high then it will check o_ovf within range 2 to 20, if o_ovf is low then it will consecutive repetition o_ovf low value, if i_ovf is high then check o_ovf is transitions high or not using $rose.
 
