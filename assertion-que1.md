@@ -154,7 +154,7 @@ In this case start bit high @ 35, after o_ovf fell @ 175, after o_ovf high @ 205
 
 **case 3: o_ovf felling after range**  
 
-In this case start bit high @ 35, after o_ovf felling after range @ 245 so it will fail @ 225 check output and waveform, 
+In this case start bit high @ 35, after o_ovf felling after range @ 245 so it will fail @ 225 because it will check till 20 cycle only check output and waveform, 
  
 **output:**
 ![after_range1](https://user-images.githubusercontent.com/110448382/221415171-64d20761-b1a0-499b-be35-b9afb4f2b135.png)
