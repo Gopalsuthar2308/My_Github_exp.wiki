@@ -124,7 +124,13 @@
 
     endmodule : assertion_test
 
-If start bit is high then it will check o_ovf within range 2 to 20, if o_ovf is low then it will consecutive repetition o_ovf low value, if i_ovf is high then check o_ovf is transitions high or not using $rose.
+In this code first it will check If start bit is high then same clock it will check o_ovf is high or not after it will check within range 2 to 20 o_ovf felling or nor using delay range and $fell, if o_ovf is fell then it will consecutive repetition check o_ovf is low, after any clock if o_ovf is high then check i_ovf is transitions high or not using $rose if both i_ovf and o_ovf is high at same clock then assertion is pass otherwise fail.
+
+In this code firstly we were initiating the value 1 to the start and o_ouf both variables.  
+then at 20 ns o_ouf we were made zero and this continuously went to 210 ns then we were making both variables of the i_ouf and o_outf
+to 1.
+we wrote 3 assertions sequences in there initiating the variable of the start,o_ouf, and i_ouf variables.
+in the assertions property we were using nonoverlapping conditions in there we wrote conditions like after the start variable is high then 2ns to 20ns o_ouf also high and the i_ouf variable also follows the same as the o_ouf variable. like after 235ns assertions is passed.
 
 **output:**
 
