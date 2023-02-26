@@ -157,13 +157,20 @@ In this case start bit high @ 35, after o_ovf fell @ 175, after o_ovf high @ 205
 In this case start bit high @ 35, after o_ovf felling after range @ 245 so it will fail @ 225 check output and waveform, 
  
 **output:**
+![after_range1](https://user-images.githubusercontent.com/110448382/221415171-64d20761-b1a0-499b-be35-b9afb4f2b135.png)
+
 
 **waveform:**
+![after_range](https://user-images.githubusercontent.com/110448382/221415186-973f677e-1865-4003-b96d-e20b5a754db7.png)
+
 
 **case 4: i_ovf high before o_ovf**  
 
 In this case start bit high @ 35, after o_ovf fell @ 125, after o_ovf high @ 175 but same cycle i_ovf not transition high so it will fail @ 175 check output and waveform, 
  
 **output:**
+![i_before1](https://user-images.githubusercontent.com/110448382/221415201-2327801a-ab1b-49b2-bc21-bcb8cf186440.png)
+
 
 **waveform:**
+![i_before](https://user-images.githubusercontent.com/110448382/221415206-ceb9b7bb-721b-4ea8-8991-625c1dd5d2ad.png)
