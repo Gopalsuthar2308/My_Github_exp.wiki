@@ -126,6 +126,37 @@
 
 In this code first it will check If start bit is high then same clock it will check o_ovf is high or not after it will check within range 2 to 20 o_ovf felling or nor using delay range and $fell, if o_ovf is fell then it will consecutive repetition check o_ovf is low, after any clock if o_ovf is high then check i_ovf is transitions high or not using $rose if both i_ovf and o_ovf is high at same clock then assertion is pass otherwise fail.
 
+**case 1: i_ovf and o_ovf same cycle high**  
+
+In this case start bit high @ 35, after o_ovf fell @ 175, o_ovf and i_ovf both high @ 205 so it will pass that cycle, check output and waveform, 
+ 
+**output:**
+
+**waveform:**
+
+
+**case 2: o_ovf high before i_ovf**  
+
+In this case start bit high @ 35, after o_ovf fell @ 175, after o_ovf high @ 205 but i_ovf high @ 215 so it throw failure @ 205 check output and waveform, 
+ 
+**output:**
+
+**waveform:**
+
+
+**case 3: o_ovf felling after range**
+ 
+**output:**
+
+**waveform:**
+
+**case 4: i_ovf high before o_ovf**
+ 
+**output:**
+
+**waveform:**
+
+
 In this code firstly we were initiating the value 1 to the start and o_ouf both variables.  
 then at 20 ns o_ouf we were made zero and this continuously went to 210 ns then we were making both variables of the i_ouf and o_outf
 to 1.
