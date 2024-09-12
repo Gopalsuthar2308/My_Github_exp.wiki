@@ -1,4 +1,4 @@
-**1. Vim-Gvim Shortcut**  
+# 1. Vim-Gvim Shortcut  
 
 gg -> it will go first line in the file.  
 G -> it will go the last line in the file.  
